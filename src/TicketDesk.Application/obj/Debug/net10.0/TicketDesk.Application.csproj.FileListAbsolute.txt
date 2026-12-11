@@ -1,0 +1,15 @@
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\bin\Debug\net10.0\TicketDesk.Application.deps.json
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\bin\Debug\net10.0\TicketDesk.Application.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\bin\Debug\net10.0\TicketDesk.Application.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\bin\Debug\net10.0\TicketDesk.Domain.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\bin\Debug\net10.0\TicketDesk.Domain.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.csproj.AssemblyReference.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.AssemblyInfoInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.AssemblyInfo.cs
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.csproj.CoreCompileInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDe.E6E97C44.Up2Date
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\refint\TicketDesk.Application.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\TicketDesk.Application.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Application\obj\Debug\net10.0\ref\TicketDesk.Application.dll

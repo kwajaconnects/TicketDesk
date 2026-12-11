@@ -1,0 +1,15 @@
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Infrastructure.deps.json
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Infrastructure.runtimeconfig.json
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Infrastructure.dll
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Infrastructure.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.AssemblyInfo.cs
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDe.B04CD4A2.Up2Date
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\refint\TicketDesk.Infrastructure.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\TicketDesk.Infrastructure.genruntimeconfig.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Infrastructure\obj\Debug\ref\TicketDesk.Infrastructure.dll

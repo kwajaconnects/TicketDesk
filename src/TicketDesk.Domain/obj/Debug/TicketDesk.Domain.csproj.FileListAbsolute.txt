@@ -1,0 +1,11 @@
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Domain.deps.json
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Domain.dll
+C:\Users\kbshaik\AppData\Local\Temp\opencode\ticketdesk-build\TicketDesk.Domain.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.AssemblyInfoInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.AssemblyInfo.cs
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.csproj.CoreCompileInputs.cache
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\refint\TicketDesk.Domain.dll
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\TicketDesk.Domain.pdb
+C:\Users\kbshaik\Desktop\TicketDesk\src\TicketDesk.Domain\obj\Debug\ref\TicketDesk.Domain.dll

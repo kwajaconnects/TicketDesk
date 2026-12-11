@@ -1,0 +1,110 @@
+@TicketDesk.Api_HostAddress = http://localhost:5277
+@accessToken = paste-jwt-from-login-here
+@adminAccessToken = paste-admin-jwt-here
+@myId = paste-your-user-id-here
+
+### Login (anonymous) -> { token, email, name, role }
+POST {{TicketDesk.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "agent@ticketdesk.com",
+  "password": "Agent@123"
+}
+
+### Update my own profile (any authenticated user; no Admin role required)
+### Send only the fields to change. Role and IsActive cannot be changed here.
+### When "password" is supplied, "currentPassword" must also be supplied.
+### -> 200 { id, name, email, role, isActive } | 400 | 401 | 409
+PATCH {{TicketDesk.Api_HostAddress}}/api/users/me
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "name": "New Agent Name",
+  "email": "new-agent@ticketdesk.com",
+  "currentPassword": "current-password",
+  "password": "new-password"
+}
+
+### Verify the stored profile (the /api/auth/me claims are stale until you log in again)
+GET {{TicketDesk.Api_HostAddress}}/api/users/{{myId}}
+Authorization: Bearer {{accessToken}}
+
+@categoryId = 9ba650d3-1324-4055-93c3-eabf1d68319c
+@ticketId = paste-ticket-id-here
+@commentId = paste-comment-id-here
+@agentId = paste-agent-user-id-here
+
+### Create a ticket WITH comments (customer). Comments are optional and
+### belong to the ticket; author comes from the token, never from the body.
+### -> 201 full ticket with comments | 400 (validation) | 403 (admin adding comments)
+POST {{TicketDesk.Api_HostAddress}}/api/tickets
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "title": "Laptop won't boot",
+  "description": "Blank screen after the logo since this morning.",
+  "categoryId": "{{categoryId}}",
+  "priority": "High",
+  "comments": [
+    { "body": "I already tried a different power adapter." },
+    { "body": "The issue started after yesterday's update." }
+  ]
+}
+
+### Create a ticket WITHOUT comments - still valid, comments = []
+POST {{TicketDesk.Api_HostAddress}}/api/tickets
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "title": "Invoice shows wrong amount",
+  "description": "Twelve seats listed instead of ten.",
+  "categoryId": "{{categoryId}}",
+  "priority": "Medium"
+}
+
+### Read my tickets (customers see only their own, with all comments)
+GET {{TicketDesk.Api_HostAddress}}/api/tickets
+Authorization: Bearer {{accessToken}}
+
+### Add and/or delete comments through the ticket's update flow.
+### Owner may add comments and delete only their own. Admin may delete any
+### comment but cannot add. Editing a comment is not supported.
+### -> 200 full ticket with updated comments | 403 | 404
+PATCH {{TicketDesk.Api_HostAddress}}/api/tickets/{{ticketId}}
+Authorization: Bearer {{accessToken}}
+Content-Type: application/json
+
+{
+  "commentsToAdd": [
+    { "body": "Additional detail from the customer." }
+  ],
+  "commentIdsToRemove": [
+    "{{commentId}}"
+  ]
+}
+
+### Admin: read any ticket, its comments, its problem (title/description)
+### and its department (categoryName). No comment write access via creation.
+GET {{TicketDesk.Api_HostAddress}}/api/tickets/{{ticketId}}
+Authorization: Bearer {{adminAccessToken}}
+
+### List agents. Use the `id` field of one of these users as agentId below.
+GET {{TicketDesk.Api_HostAddress}}/api/tickets/agents
+Authorization: Bearer {{adminAccessToken}}
+
+### Assign a ticket (Admin/Agent only).
+### IMPORTANT: agentId must be a single GUID string (the `id` from the agents
+### response), NOT the whole agent object. Sending an object or a malformed
+### GUID makes model binding fail with 400 before the action runs.
+### -> 204 No Content | 400 | 403 | 404
+POST {{TicketDesk.Api_HostAddress}}/api/tickets/{{ticketId}}/assign
+Authorization: Bearer {{adminAccessToken}}
+Content-Type: application/json
+
+{
+  "agentId": "{{agentId}}"
+}
